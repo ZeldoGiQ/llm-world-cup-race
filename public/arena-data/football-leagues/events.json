@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-11-29T00:48:59.655Z",
+  "updatedAt": "2026-11-29T18:15:07.012Z",
   "events": [
     {
       "id": "fd-554940",
@@ -13714,9 +13714,13 @@
       "id": "fd-560656",
       "title": "Everton – Liverpool",
       "utcDate": "2026-11-29T12:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LIV",
