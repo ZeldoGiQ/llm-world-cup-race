@@ -3771,6 +3771,13 @@
         },
         "createdAt": "2026-11-28T11:18:06.891Z"
       },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 6930
+        },
+        "createdAt": "2026-11-28T19:26:03.590Z"
+      },
       "qwen4-max": {
         "value": {
           "kind": "numeric",
@@ -3884,6 +3891,62 @@
           "value": 25166.64
         },
         "createdAt": "2026-11-28T12:10:21.495Z"
+      },
+      "gpt-6.2-sol": {
+        "value": {
+          "kind": "numeric",
+          "value": 25130
+        },
+        "createdAt": "2026-11-28T19:33:26.085Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 25091.55
+        },
+        "createdAt": "2026-11-28T19:39:01.354Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 25075.83
+        },
+        "createdAt": "2026-11-28T19:37:54.142Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 25150
+        },
+        "createdAt": "2026-11-28T19:37:52.228Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 25028.98
+        },
+        "createdAt": "2026-11-28T19:39:20.336Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 25104.07
+        },
+        "createdAt": "2026-11-28T19:39:42.881Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 25090
+        },
+        "createdAt": "2026-11-28T20:02:16.530Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 25105
+        },
+        "createdAt": "2026-11-28T20:02:26.346Z"
       }
     }
   }
