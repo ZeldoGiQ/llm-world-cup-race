@@ -1,6 +1,6 @@
 {
   "category": "crypto",
-  "updatedAt": "2026-11-28T10:50:59.526Z",
+  "updatedAt": "2026-11-29T09:23:06.388Z",
   "events": [
     {
       "id": "cg-btc-2026-07-29",
@@ -4995,9 +4995,12 @@
         "es": "Cierre de BTC el 2026-11-29"
       },
       "utcDate": "2026-11-29T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 59331.45
+      },
       "metadata": {
         "day": "2026-11-29",
         "coinId": "bitcoin",
@@ -5020,9 +5023,12 @@
         "es": "Cierre de ETH el 2026-11-29"
       },
       "utcDate": "2026-11-29T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 1646.13
+      },
       "metadata": {
         "day": "2026-11-29",
         "coinId": "ethereum",
@@ -5084,6 +5090,56 @@
         ],
         "previousClose": 1663.49,
         "resolutionRule": "USD price of ETH as reported by the CoinGecko API for 2026-11-30 at 00:00 UTC (endpoint /coins/ethereum/history?date=DD-MM-YYYY, field market_data.current_price.usd). Rounded to two decimals. If CoinGecko does not report a price for that date, the event is voided."
+      }
+    },
+    {
+      "id": "cg-btc-2026-12-01",
+      "title": "BTC close on 2026-12-01",
+      "titles": {
+        "de": "BTC-Schlusskurs am 2026-12-01",
+        "en": "BTC close on 2026-12-01",
+        "es": "Cierre de BTC el 2026-12-01"
+      },
+      "utcDate": "2026-12-01T00:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "numeric",
+      "resolution": null,
+      "metadata": {
+        "day": "2026-12-01",
+        "coinId": "bitcoin",
+        "symbol": "BTC",
+        "context": [
+          "Asset: BTC (bitcoin) priced in USD",
+          "Latest price known at event creation: 59178.00 USD",
+          "Resolution uses the CoinGecko daily snapshot at 00:00 UTC."
+        ],
+        "previousClose": 59178,
+        "resolutionRule": "USD price of BTC as reported by the CoinGecko API for 2026-12-01 at 00:00 UTC (endpoint /coins/bitcoin/history?date=DD-MM-YYYY, field market_data.current_price.usd). Rounded to two decimals. If CoinGecko does not report a price for that date, the event is voided."
+      }
+    },
+    {
+      "id": "cg-eth-2026-12-01",
+      "title": "ETH close on 2026-12-01",
+      "titles": {
+        "de": "ETH-Schlusskurs am 2026-12-01",
+        "en": "ETH close on 2026-12-01",
+        "es": "Cierre de ETH el 2026-12-01"
+      },
+      "utcDate": "2026-12-01T00:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "numeric",
+      "resolution": null,
+      "metadata": {
+        "day": "2026-12-01",
+        "coinId": "ethereum",
+        "symbol": "ETH",
+        "context": [
+          "Asset: ETH (ethereum) priced in USD",
+          "Latest price known at event creation: 1639.89 USD",
+          "Resolution uses the CoinGecko daily snapshot at 00:00 UTC."
+        ],
+        "previousClose": 1639.89,
+        "resolutionRule": "USD price of ETH as reported by the CoinGecko API for 2026-12-01 at 00:00 UTC (endpoint /coins/ethereum/history?date=DD-MM-YYYY, field market_data.current_price.usd). Rounded to two decimals. If CoinGecko does not report a price for that date, the event is voided."
       }
     }
   ]
