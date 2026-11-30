@@ -1,6 +1,6 @@
 {
   "category": "crypto",
-  "updatedAt": "2026-11-30T10:33:06.611Z",
+  "updatedAt": "2026-11-30T23:39:58.208Z",
   "events": [
     {
       "id": "cg-btc-2026-07-29",
@@ -5051,9 +5051,12 @@
         "es": "Cierre de BTC el 2026-11-30"
       },
       "utcDate": "2026-11-30T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 59962.54
+      },
       "metadata": {
         "day": "2026-11-30",
         "coinId": "bitcoin",
@@ -5076,9 +5079,12 @@
         "es": "Cierre de ETH el 2026-11-30"
       },
       "utcDate": "2026-11-30T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 1654.84
+      },
       "metadata": {
         "day": "2026-11-30",
         "coinId": "ethereum",
