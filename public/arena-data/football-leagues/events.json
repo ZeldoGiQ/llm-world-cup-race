@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-11-29T18:15:07.012Z",
+  "updatedAt": "2026-11-30T00:44:02.524Z",
   "events": [
     {
       "id": "fd-554940",
@@ -13746,9 +13746,13 @@
       "id": "fd-560657",
       "title": "Fulham – Bournemouth",
       "utcDate": "2026-11-29T14:05:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BOU",
@@ -13774,9 +13778,13 @@
       "id": "fd-560659",
       "title": "Brighton Hove – Newcastle",
       "utcDate": "2026-11-29T14:05:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NEW",
@@ -13802,9 +13810,13 @@
       "id": "fd-560660",
       "title": "Sunderland – Tottenham",
       "utcDate": "2026-11-29T14:05:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "TOT",
@@ -13830,9 +13842,13 @@
       "id": "fd-560661",
       "title": "Crystal Palace – Hull City",
       "utcDate": "2026-11-29T14:05:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "HUL",
@@ -13858,9 +13874,13 @@
       "id": "fd-560654",
       "title": "Arsenal – Man City",
       "utcDate": "2026-11-29T16:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MCI",
