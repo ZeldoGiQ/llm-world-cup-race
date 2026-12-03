@@ -436,6 +436,54 @@
         "code": "api-error",
         "createdAt": "2026-12-01T10:45:11.260Z"
       }
+    },
+    "fd-560663": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T08:50:34.025Z"
+      }
+    },
+    "fd-560664": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T08:54:56.711Z"
+      }
+    },
+    "fd-560665": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T08:59:17.846Z"
+      }
+    },
+    "fd-560669": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T09:03:39.713Z"
+      }
+    },
+    "fd-560666": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T09:08:01.637Z"
+      }
+    },
+    "fd-560667": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T09:12:22.557Z"
+      }
+    },
+    "fd-560670": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T09:16:43.976Z"
+      }
+    },
+    "fd-560671": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-02T09:21:06.230Z"
+      }
     }
   }
 }
