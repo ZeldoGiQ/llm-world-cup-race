@@ -168,6 +168,18 @@
         "code": "api-error",
         "createdAt": "2026-12-02T09:29:49.329Z"
       }
+    },
+    "cg-btc-2026-12-04": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-03T11:30:02.123Z"
+      }
+    },
+    "cg-eth-2026-12-04": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-03T11:39:10.695Z"
+      }
     }
   }
 }

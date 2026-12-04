@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-03T13:48:38.419Z",
+  "updatedAt": "2026-12-04T08:41:06.745Z",
   "events": [
     {
       "id": "fd-554940",
@@ -13938,9 +13938,13 @@
       "id": "fd-560663",
       "title": "Liverpool – Sunderland",
       "utcDate": "2026-12-02T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SUN",
@@ -13966,9 +13970,13 @@
       "id": "fd-560664",
       "title": "Hull City – Nottingham",
       "utcDate": "2026-12-02T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NOT",
@@ -13994,9 +14002,13 @@
       "id": "fd-560665",
       "title": "Chelsea – Crystal Palace",
       "utcDate": "2026-12-02T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CRY",
@@ -14022,9 +14034,13 @@
       "id": "fd-560669",
       "title": "Man City – Leeds United",
       "utcDate": "2026-12-02T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LEE",
@@ -14050,9 +14066,13 @@
       "id": "fd-560666",
       "title": "Aston Villa – Everton",
       "utcDate": "2026-12-02T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "EVE",
@@ -14078,9 +14098,13 @@
       "id": "fd-560667",
       "title": "Brentford – Arsenal",
       "utcDate": "2026-12-02T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ARS",
@@ -14106,9 +14130,13 @@
       "id": "fd-560670",
       "title": "Newcastle – Man United",
       "utcDate": "2026-12-02T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MUN",
@@ -14134,9 +14162,13 @@
       "id": "fd-560671",
       "title": "Bournemouth – Brighton Hove",
       "utcDate": "2026-12-02T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BHA",
@@ -14995,6 +15027,34 @@
         "matchday": 15,
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560686. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-560690",
+      "title": "Liverpool – Leeds United",
+      "utcDate": "2026-12-12T15:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "LEE",
+          "name": "Leeds United"
+        },
+        "home": {
+          "tla": "LIV",
+          "name": "Liverpool"
+        },
+        "context": [
+          "Competition: Premier League",
+          "Matchday: 15",
+          "Home team: Liverpool",
+          "Away team: Leeds United"
+        ],
+        "matchday": 15,
+        "competition": "Premier League",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560690. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
       }
     }
