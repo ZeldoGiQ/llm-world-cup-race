@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-04T08:41:06.745Z",
+  "updatedAt": "2026-12-04T17:25:54.323Z",
   "events": [
     {
       "id": "fd-554940",
@@ -14194,9 +14194,13 @@
       "id": "fd-560662",
       "title": "Tottenham – Fulham",
       "utcDate": "2026-12-03T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FUL",
