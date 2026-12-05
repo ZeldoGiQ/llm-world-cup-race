@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-05T00:09:17.736Z",
+  "updatedAt": "2026-12-05T23:27:03.999Z",
   "events": [
     {
       "id": "fd-554940",
@@ -14226,9 +14226,13 @@
       "id": "fd-560676",
       "title": "Chelsea – Liverpool",
       "utcDate": "2026-12-05T12:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LIV",
@@ -14254,9 +14258,13 @@
       "id": "fd-560673",
       "title": "Man United – Coventry City",
       "utcDate": "2026-12-05T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "COV",
@@ -14282,9 +14290,13 @@
       "id": "fd-560674",
       "title": "Leeds United – Ipswich Town",
       "utcDate": "2026-12-05T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "IPS",
@@ -14310,9 +14322,13 @@
       "id": "fd-560678",
       "title": "Bournemouth – Hull City",
       "utcDate": "2026-12-05T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "HUL",
@@ -14338,9 +14354,13 @@
       "id": "fd-560679",
       "title": "Aston Villa – Crystal Palace",
       "utcDate": "2026-12-05T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CRY",
@@ -14366,9 +14386,13 @@
       "id": "fd-560680",
       "title": "Nottingham – Brighton Hove",
       "utcDate": "2026-12-05T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BHA",

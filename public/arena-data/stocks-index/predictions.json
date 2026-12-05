@@ -4408,6 +4408,55 @@
           "value": 26833.3
         },
         "createdAt": "2026-12-05T09:25:07.108Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 26820
+        },
+        "createdAt": "2026-12-05T18:01:08.428Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 26850
+        },
+        "createdAt": "2026-12-05T18:02:19.950Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 26810
+        },
+        "createdAt": "2026-12-05T18:01:13.758Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 26750
+        },
+        "createdAt": "2026-12-05T18:01:31.594Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 26800
+        },
+        "createdAt": "2026-12-05T18:11:23.916Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 26726.39
+        },
+        "createdAt": "2026-12-05T18:04:55.240Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 26806
+        },
+        "createdAt": "2026-12-05T18:02:32.267Z"
       }
     }
   }
