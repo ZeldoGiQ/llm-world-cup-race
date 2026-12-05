@@ -18868,6 +18868,59 @@
         },
         "createdAt": "2026-12-04T18:23:37.743Z"
       }
+    },
+    "cg-btc-2026-12-07": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 41709
+        },
+        "createdAt": "2026-12-05T13:17:45.391Z"
+      },
+      "claude-5.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 41700
+        },
+        "createdAt": "2026-12-05T17:28:04.962Z"
+      },
+      "claude-fable-5-2": {
+        "value": {
+          "kind": "numeric",
+          "value": 41709
+        },
+        "createdAt": "2026-12-05T17:28:04.687Z"
+      },
+      "claude-opus-5-5": {
+        "value": {
+          "kind": "numeric",
+          "value": 41709
+        },
+        "createdAt": "2026-12-05T17:28:04.019Z"
+      },
+      "gemini-4-hydrogen": {
+        "value": {
+          "kind": "numeric",
+          "value": 41709
+        },
+        "createdAt": "2026-12-05T17:28:17.551Z"
+      },
+      "gemini-4-neon": {
+        "value": {
+          "kind": "numeric",
+          "value": 41709
+        },
+        "createdAt": "2026-12-05T17:28:24.115Z"
+      }
+    },
+    "cg-eth-2026-12-07": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 1276.17
+        },
+        "createdAt": "2026-12-05T13:17:45.391Z"
+      }
     }
   }
 }
