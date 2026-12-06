@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-06T04:16:20.349Z",
+  "updatedAt": "2026-12-06T22:02:57.418Z",
   "events": [
     {
       "id": "fd-554940",
@@ -14450,9 +14450,13 @@
       "id": "fd-560675",
       "title": "Newcastle – Sunderland",
       "utcDate": "2026-12-06T14:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SUN",
@@ -14478,9 +14482,13 @@
       "id": "fd-560681",
       "title": "Everton – Fulham",
       "utcDate": "2026-12-06T14:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FUL",
@@ -14506,9 +14514,13 @@
       "id": "fd-560672",
       "title": "Tottenham – Arsenal",
       "utcDate": "2026-12-06T16:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ARS",

@@ -532,6 +532,24 @@
         "code": "api-error",
         "createdAt": "2026-12-05T17:06:12.457Z"
       }
+    },
+    "fd-560675": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-06T03:56:17.370Z"
+      }
+    },
+    "fd-560681": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-06T04:00:41.656Z"
+      }
+    },
+    "fd-560672": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-06T13:18:32.052Z"
+      }
     }
   }
 }
