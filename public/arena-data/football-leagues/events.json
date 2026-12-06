@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-05T23:27:03.999Z",
+  "updatedAt": "2026-12-06T04:16:20.349Z",
   "events": [
     {
       "id": "fd-554940",
@@ -14418,9 +14418,13 @@
       "id": "fd-560677",
       "title": "Brentford – Man City",
       "utcDate": "2026-12-05T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MCI",
@@ -15031,6 +15035,62 @@
       }
     },
     {
+      "id": "fd-565888",
+      "title": "HSV – Schalke",
+      "utcDate": "2026-12-11T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "S04",
+          "name": "Schalke"
+        },
+        "home": {
+          "tla": "HSV",
+          "name": "HSV"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 13",
+          "Home team: HSV",
+          "Away team: Schalke"
+        ],
+        "matchday": 13,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565888. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565884",
+      "title": "SC Paderborn – Elversberg",
+      "utcDate": "2026-12-12T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ELV",
+          "name": "Elversberg"
+        },
+        "home": {
+          "tla": "SCP",
+          "name": "SC Paderborn"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 13",
+          "Home team: SC Paderborn",
+          "Away team: Elversberg"
+        ],
+        "matchday": 13,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565884. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
       "id": "fd-560686",
       "title": "Ipswich Town – Newcastle",
       "utcDate": "2026-12-12T15:00:00.000Z",
@@ -15279,6 +15339,34 @@
         "matchday": 15,
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560683. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-560684",
+      "title": "Hull City – Tottenham",
+      "utcDate": "2026-12-14T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "TOT",
+          "name": "Tottenham"
+        },
+        "home": {
+          "tla": "HUL",
+          "name": "Hull City"
+        },
+        "context": [
+          "Competition: Premier League",
+          "Matchday: 15",
+          "Home team: Hull City",
+          "Away team: Tottenham"
+        ],
+        "matchday": 15,
+        "competition": "Premier League",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560684. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
       }
     }

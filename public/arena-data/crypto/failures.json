@@ -192,6 +192,18 @@
         "code": "api-error",
         "createdAt": "2026-12-04T17:00:48.600Z"
       }
+    },
+    "cg-btc-2026-12-06": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-05T17:10:34.167Z"
+      }
+    },
+    "cg-eth-2026-12-06": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-05T17:14:55.580Z"
+      }
     }
   }
 }
