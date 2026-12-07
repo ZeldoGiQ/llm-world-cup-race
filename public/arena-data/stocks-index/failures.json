@@ -54,6 +54,24 @@
         "code": "api-error",
         "createdAt": "2026-11-29T17:53:13.994Z"
       }
+    },
+    "yf-gdaxi-2026-12-11": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-06T22:03:10.412Z"
+      }
+    },
+    "yf-gspc-2026-12-11": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-06T21:58:49.098Z"
+      }
+    },
+    "yf-ndx-2026-12-11": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-06T22:07:32.076Z"
+      }
     }
   }
 }
