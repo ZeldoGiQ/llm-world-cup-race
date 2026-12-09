@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-08T17:08:23.388Z",
+  "updatedAt": "2026-12-09T02:53:54.308Z",
   "events": [
     {
       "id": "fd-554940",
@@ -15411,6 +15411,34 @@
       }
     },
     {
+      "id": "fd-565889",
+      "title": "Mainz – Freiburg",
+      "utcDate": "2026-12-13T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SCF",
+          "name": "Freiburg"
+        },
+        "home": {
+          "tla": "M05",
+          "name": "Mainz"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 13",
+          "Home team: Mainz",
+          "Away team: Freiburg"
+        ],
+        "matchday": 13,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565889. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
       "id": "fd-560687",
       "title": "Coventry City – Aston Villa",
       "utcDate": "2026-12-13T16:30:00.000Z",
@@ -15436,6 +15464,62 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560687. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-565891",
+      "title": "Hoffenheim – Bayern",
+      "utcDate": "2026-12-13T16:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "FCB",
+          "name": "Bayern"
+        },
+        "home": {
+          "tla": "TSG",
+          "name": "Hoffenheim"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 13",
+          "Home team: Hoffenheim",
+          "Away team: Bayern"
+        ],
+        "matchday": 13,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565891. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565885",
+      "title": "Bremen – Leverkusen",
+      "utcDate": "2026-12-13T18:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "B04",
+          "name": "Leverkusen"
+        },
+        "home": {
+          "tla": "SVW",
+          "name": "Bremen"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 13",
+          "Home team: Bremen",
+          "Away team: Leverkusen"
+        ],
+        "matchday": 13,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565885. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
       }
     },
     {
@@ -15495,6 +15579,34 @@
       }
     },
     {
+      "id": "fd-565894",
+      "title": "Bayern – Bremen",
+      "utcDate": "2026-12-18T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SVW",
+          "name": "Bremen"
+        },
+        "home": {
+          "tla": "FCB",
+          "name": "Bayern"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Bayern",
+          "Away team: Bremen"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565894. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
       "id": "fd-560695",
       "title": "Brentford – Newcastle",
       "utcDate": "2026-12-19T12:30:00.000Z",
@@ -15520,6 +15632,118 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560695. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-565895",
+      "title": "Elversberg – HSV",
+      "utcDate": "2026-12-19T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "HSV",
+          "name": "HSV"
+        },
+        "home": {
+          "tla": "ELV",
+          "name": "Elversberg"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Elversberg",
+          "Away team: HSV"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565895. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565896",
+      "title": "Leverkusen – Frankfurt",
+      "utcDate": "2026-12-19T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SGE",
+          "name": "Frankfurt"
+        },
+        "home": {
+          "tla": "B04",
+          "name": "Leverkusen"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Leverkusen",
+          "Away team: Frankfurt"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565896. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565899",
+      "title": "Mainz – 1. FC Köln",
+      "utcDate": "2026-12-19T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "KOE",
+          "name": "1. FC Köln"
+        },
+        "home": {
+          "tla": "M05",
+          "name": "Mainz"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Mainz",
+          "Away team: 1. FC Köln"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565899. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565901",
+      "title": "Augsburg – SC Paderborn",
+      "utcDate": "2026-12-19T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SCP",
+          "name": "SC Paderborn"
+        },
+        "home": {
+          "tla": "FCA",
+          "name": "Augsburg"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Augsburg",
+          "Away team: SC Paderborn"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565901. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
       }
     },
     {
@@ -15632,6 +15856,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560700. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-565898",
+      "title": "RB Leipzig – Dortmund",
+      "utcDate": "2026-12-19T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BVB",
+          "name": "Dortmund"
+        },
+        "home": {
+          "tla": "RBL",
+          "name": "RB Leipzig"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: RB Leipzig",
+          "Away team: Dortmund"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565898. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
       }
     }
   ]
