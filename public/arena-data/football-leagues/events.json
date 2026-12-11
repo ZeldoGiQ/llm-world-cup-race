@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-10T07:05:57.772Z",
+  "updatedAt": "2026-12-11T00:37:11.928Z",
   "events": [
     {
       "id": "fd-554940",
@@ -14898,9 +14898,13 @@
       "id": "fd-575280",
       "title": "Arsenal – Real Madrid",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 4,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "RMA",
@@ -14926,9 +14930,13 @@
       "id": "fd-575286",
       "title": "Dortmund – Inter",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "INT",
@@ -14954,9 +14962,13 @@
       "id": "fd-575290",
       "title": "PSV – Atleti",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ATL",
@@ -14982,9 +14994,13 @@
       "id": "fd-575295",
       "title": "Liverpool – Porto",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FCP",
@@ -15010,9 +15026,13 @@
       "id": "fd-575315",
       "title": "RC Lens – Bodø/Glimt",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 4,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FK",
@@ -15038,9 +15058,13 @@
       "id": "fd-575317",
       "title": "LASK – Fenerbahçe",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FEN",
@@ -15066,9 +15090,13 @@
       "id": "fd-575322",
       "title": "Stuttgart – Lille",
       "utcDate": "2026-12-09T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LIL",
@@ -16039,6 +16067,34 @@
         "matchday": 16,
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560699. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-560701",
+      "title": "Chelsea – Aston Villa",
+      "utcDate": "2026-12-21T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "AVL",
+          "name": "Aston Villa"
+        },
+        "home": {
+          "tla": "CHE",
+          "name": "Chelsea"
+        },
+        "context": [
+          "Competition: Premier League",
+          "Matchday: 16",
+          "Home team: Chelsea",
+          "Away team: Aston Villa"
+        ],
+        "matchday": 16,
+        "competition": "Premier League",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560701. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
       }
     }
