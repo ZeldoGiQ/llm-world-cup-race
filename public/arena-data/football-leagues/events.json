@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-11T00:37:11.928Z",
+  "updatedAt": "2026-12-12T08:24:58.316Z",
   "events": [
     {
       "id": "fd-554940",
@@ -15122,9 +15122,13 @@
       "id": "fd-565888",
       "title": "HSV – Schalke",
       "utcDate": "2026-12-11T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "S04",
@@ -15399,6 +15403,34 @@
       }
     },
     {
+      "id": "fd-564787",
+      "title": "Atleti – Valencia",
+      "utcDate": "2026-12-13T13:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "VAL",
+          "name": "Valencia"
+        },
+        "home": {
+          "tla": "ATL",
+          "name": "Atleti"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 16",
+          "Home team: Atleti",
+          "Away team: Valencia"
+        ],
+        "matchday": 16,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564787. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
       "id": "fd-560682",
       "title": "Sunderland – Nottingham",
       "utcDate": "2026-12-13T14:00:00.000Z",
@@ -15508,6 +15540,34 @@
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565889. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-564781",
+      "title": "Deportivo – Athletic",
+      "utcDate": "2026-12-13T15:15:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ATH",
+          "name": "Athletic"
+        },
+        "home": {
+          "tla": "DEP",
+          "name": "Deportivo"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 16",
+          "Home team: Deportivo",
+          "Away team: Athletic"
+        ],
+        "matchday": 16,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564781. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
       }
     },
     {
@@ -16043,6 +16103,34 @@
       }
     },
     {
+      "id": "fd-565897",
+      "title": "Freiburg – Stuttgart",
+      "utcDate": "2026-12-20T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "VFB",
+          "name": "Stuttgart"
+        },
+        "home": {
+          "tla": "SCF",
+          "name": "Freiburg"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Freiburg",
+          "Away team: Stuttgart"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565897. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
       "id": "fd-560699",
       "title": "Arsenal – Man United",
       "utcDate": "2026-12-20T16:30:00.000Z",
@@ -16068,6 +16156,62 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560699. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-565900",
+      "title": "Union Berlin – Hoffenheim",
+      "utcDate": "2026-12-20T16:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "TSG",
+          "name": "Hoffenheim"
+        },
+        "home": {
+          "tla": "UNB",
+          "name": "Union Berlin"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Union Berlin",
+          "Away team: Hoffenheim"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565900. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565893",
+      "title": "Schalke – M'gladbach",
+      "utcDate": "2026-12-20T18:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BMG",
+          "name": "M'gladbach"
+        },
+        "home": {
+          "tla": "S04",
+          "name": "Schalke"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 14",
+          "Home team: Schalke",
+          "Away team: M'gladbach"
+        ],
+        "matchday": 14,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565893. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
       }
     },
     {
