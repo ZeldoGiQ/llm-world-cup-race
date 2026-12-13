@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-12T08:24:58.316Z",
+  "updatedAt": "2026-12-13T13:50:24.638Z",
   "events": [
     {
       "id": "fd-554940",
@@ -15154,9 +15154,13 @@
       "id": "fd-565884",
       "title": "SC Paderborn – Elversberg",
       "utcDate": "2026-12-12T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 4,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ELV",
@@ -15182,9 +15186,13 @@
       "id": "fd-565886",
       "title": "Stuttgart – Union Berlin",
       "utcDate": "2026-12-12T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "UNB",
@@ -15210,9 +15218,13 @@
       "id": "fd-565887",
       "title": "Dortmund – Augsburg",
       "utcDate": "2026-12-12T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 4,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FCA",
@@ -15238,9 +15250,13 @@
       "id": "fd-565890",
       "title": "1. FC Köln – RB Leipzig",
       "utcDate": "2026-12-12T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 4,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "RBL",
@@ -15266,9 +15282,13 @@
       "id": "fd-560686",
       "title": "Ipswich Town – Newcastle",
       "utcDate": "2026-12-12T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NEW",
@@ -15294,9 +15314,13 @@
       "id": "fd-560690",
       "title": "Liverpool – Leeds United",
       "utcDate": "2026-12-12T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LEE",
@@ -15322,9 +15346,13 @@
       "id": "fd-560691",
       "title": "Fulham – Brentford",
       "utcDate": "2026-12-12T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BRE",
@@ -15350,9 +15378,13 @@
       "id": "fd-560689",
       "title": "Man City – Chelsea",
       "utcDate": "2026-12-12T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CHE",
@@ -15378,9 +15410,13 @@
       "id": "fd-565892",
       "title": "M'gladbach – Frankfurt",
       "utcDate": "2026-12-12T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SGE",
@@ -15711,6 +15747,34 @@
       }
     },
     {
+      "id": "fd-564778",
+      "title": "Espanyol – Celta",
+      "utcDate": "2026-12-14T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "CEL",
+          "name": "Celta"
+        },
+        "home": {
+          "tla": "ESP",
+          "name": "Espanyol"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 16",
+          "Home team: Espanyol",
+          "Away team: Celta"
+        ],
+        "matchday": 16,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564778. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
       "id": "fd-565894",
       "title": "Bayern – Bremen",
       "utcDate": "2026-12-18T19:30:00.000Z",
@@ -15764,6 +15828,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560695. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-564797",
+      "title": "Sevilla FC – Santander",
+      "utcDate": "2026-12-19T13:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SAN",
+          "name": "Santander"
+        },
+        "home": {
+          "tla": "SEV",
+          "name": "Sevilla FC"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Sevilla FC",
+          "Away team: Santander"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564797. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
       }
     },
     {
@@ -15963,6 +16055,34 @@
       }
     },
     {
+      "id": "fd-564791",
+      "title": "Valencia – Espanyol",
+      "utcDate": "2026-12-19T15:15:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ESP",
+          "name": "Espanyol"
+        },
+        "home": {
+          "tla": "VAL",
+          "name": "Valencia"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Valencia",
+          "Away team: Espanyol"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564791. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
       "id": "fd-560700",
       "title": "Liverpool – Tottenham",
       "utcDate": "2026-12-19T17:30:00.000Z",
@@ -15991,6 +16111,34 @@
       }
     },
     {
+      "id": "fd-564792",
+      "title": "Osasuna – Villarreal",
+      "utcDate": "2026-12-19T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "VIL",
+          "name": "Villarreal"
+        },
+        "home": {
+          "tla": "OSA",
+          "name": "Osasuna"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Osasuna",
+          "Away team: Villarreal"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564792. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
       "id": "fd-565898",
       "title": "RB Leipzig – Dortmund",
       "utcDate": "2026-12-19T17:30:00.000Z",
@@ -16016,6 +16164,62 @@
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565898. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-564793",
+      "title": "Barça – Real Sociedad",
+      "utcDate": "2026-12-19T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "RSO",
+          "name": "Real Sociedad"
+        },
+        "home": {
+          "tla": "FCB",
+          "name": "Barça"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Barça",
+          "Away team: Real Sociedad"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564793. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
+      "id": "fd-564795",
+      "title": "Rayo Vallecano – Málaga",
+      "utcDate": "2026-12-20T13:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "MAL",
+          "name": "Málaga"
+        },
+        "home": {
+          "tla": "RAY",
+          "name": "Rayo Vallecano"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Rayo Vallecano",
+          "Away team: Málaga"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564795. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
       }
     },
     {
@@ -16131,6 +16335,34 @@
       }
     },
     {
+      "id": "fd-564794",
+      "title": "Celta – Atleti",
+      "utcDate": "2026-12-20T15:15:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ATL",
+          "name": "Atleti"
+        },
+        "home": {
+          "tla": "CEL",
+          "name": "Celta"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Celta",
+          "Away team: Atleti"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564794. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
       "id": "fd-560699",
       "title": "Arsenal – Man United",
       "utcDate": "2026-12-20T16:30:00.000Z",
@@ -16187,6 +16419,62 @@
       }
     },
     {
+      "id": "fd-564789",
+      "title": "Getafe – Levante",
+      "utcDate": "2026-12-20T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "LEV",
+          "name": "Levante"
+        },
+        "home": {
+          "tla": "GET",
+          "name": "Getafe"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Getafe",
+          "Away team: Levante"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564789. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
+      "id": "fd-564790",
+      "title": "Alavés – Elche",
+      "utcDate": "2026-12-20T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ELC",
+          "name": "Elche"
+        },
+        "home": {
+          "tla": "ALA",
+          "name": "Alavés"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Alavés",
+          "Away team: Elche"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564790. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
+      }
+    },
+    {
       "id": "fd-565893",
       "title": "Schalke – M'gladbach",
       "utcDate": "2026-12-20T18:30:00.000Z",
@@ -16212,6 +16500,34 @@
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565893. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-564796",
+      "title": "Deportivo – Real Madrid",
+      "utcDate": "2026-12-20T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "RMA",
+          "name": "Real Madrid"
+        },
+        "home": {
+          "tla": "DEP",
+          "name": "Deportivo"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Deportivo",
+          "Away team: Real Madrid"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564796. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
       }
     },
     {
