@@ -184,6 +184,24 @@
     "access": "early-access"
   },
   {
+    "id": "gpt-6.3-astra",
+    "name": "GPT 6.3 Astra",
+    "provider": "OpenAI",
+    "color": "#10a37f",
+    "version": "gpt-6.3-astra",
+    "releaseDate": "2026-12-06",
+    "access": "early-access"
+  },
+  {
+    "id": "gpt-6.3-astra-healthcare",
+    "name": "GPT 6.3 Astra Healthcare",
+    "provider": "OpenAI",
+    "color": "#10a37f",
+    "version": "gpt-6.3-astra-healthcare",
+    "releaseDate": "2026-12-05",
+    "access": "early-access"
+  },
+  {
     "id": "gpt-live-1.1",
     "name": "GPT Live 1.1",
     "provider": "OpenAI",
