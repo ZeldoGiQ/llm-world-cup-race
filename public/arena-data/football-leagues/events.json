@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-13T13:50:24.638Z",
+  "updatedAt": "2026-12-14T05:17:42.288Z",
   "events": [
     {
       "id": "fd-554940",
@@ -15442,9 +15442,13 @@
       "id": "fd-564787",
       "title": "Atleti – Valencia",
       "utcDate": "2026-12-13T13:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "VAL",
@@ -15470,9 +15474,13 @@
       "id": "fd-560682",
       "title": "Sunderland – Nottingham",
       "utcDate": "2026-12-13T14:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NOT",
@@ -15498,9 +15506,13 @@
       "id": "fd-560685",
       "title": "Brighton Hove – Everton",
       "utcDate": "2026-12-13T14:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "EVE",
@@ -15526,9 +15538,13 @@
       "id": "fd-560688",
       "title": "Arsenal – Bournemouth",
       "utcDate": "2026-12-13T14:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 4,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BOU",
@@ -15554,9 +15570,13 @@
       "id": "fd-565889",
       "title": "Mainz – Freiburg",
       "utcDate": "2026-12-13T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 4,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SCF",
@@ -15582,9 +15602,13 @@
       "id": "fd-564781",
       "title": "Deportivo – Athletic",
       "utcDate": "2026-12-13T15:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ATH",
@@ -15610,9 +15634,13 @@
       "id": "fd-560687",
       "title": "Coventry City – Aston Villa",
       "utcDate": "2026-12-13T16:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 6,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "AVL",
@@ -15638,9 +15666,13 @@
       "id": "fd-565891",
       "title": "Hoffenheim – Bayern",
       "utcDate": "2026-12-13T16:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FCB",
@@ -15666,9 +15698,13 @@
       "id": "fd-565885",
       "title": "Bremen – Leverkusen",
       "utcDate": "2026-12-13T18:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "B04",
@@ -15694,9 +15730,13 @@
       "id": "fd-560683",
       "title": "Crystal Palace – Man United",
       "utcDate": "2026-12-13T19:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MUN",
@@ -15772,6 +15812,34 @@
         "competition": "La Liga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564778. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PD"
+      }
+    },
+    {
+      "id": "fd-558482",
+      "title": "Frosinone – Lazio",
+      "utcDate": "2026-12-18T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "LAZ",
+          "name": "Lazio"
+        },
+        "home": {
+          "tla": "FRO",
+          "name": "Frosinone"
+        },
+        "context": [
+          "Competition: Serie A",
+          "Matchday: 16",
+          "Home team: Frosinone",
+          "Away team: Lazio"
+        ],
+        "matchday": 16,
+        "competition": "Serie A",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 558482. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "SA"
       }
     },
     {
@@ -16556,6 +16624,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560701. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-564788",
+      "title": "Athletic – Real Betis",
+      "utcDate": "2026-12-21T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BET",
+          "name": "Real Betis"
+        },
+        "home": {
+          "tla": "ATH",
+          "name": "Athletic"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 17",
+          "Home team: Athletic",
+          "Away team: Real Betis"
+        ],
+        "matchday": 17,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564788. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
       }
     }
   ]

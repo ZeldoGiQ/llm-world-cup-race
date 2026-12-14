@@ -288,6 +288,12 @@
         "code": "api-error",
         "createdAt": "2026-12-12T08:24:03.852Z"
       }
+    },
+    "cg-btc-2026-12-14": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-13T15:02:05.848Z"
+      }
     }
   }
 }
