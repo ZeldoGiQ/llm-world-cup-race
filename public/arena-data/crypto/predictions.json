@@ -22628,6 +22628,69 @@
           "value": 1377.88
         },
         "createdAt": "2026-12-16T08:09:04.450Z"
+      },
+      "gpt-6.3-astra-healthcare": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:09:07.718Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:09:51.819Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:13:45.277Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:13:29.542Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:13:40.017Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:14:11.867Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:14:09.685Z"
+      },
+      "qwen4-35b-a3b": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:13:53.401Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 1377.88
+        },
+        "createdAt": "2026-12-16T08:14:22.148Z"
       }
     }
   }
