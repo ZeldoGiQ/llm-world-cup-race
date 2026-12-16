@@ -308,6 +308,15 @@
     "access": "early-access"
   },
   {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4 35b A3b",
+    "provider": "Alibaba",
+    "color": "#eab308",
+    "version": "qwen/qwen4-35b-a3b",
+    "releaseDate": "2026-12-15",
+    "access": "early-access"
+  },
+  {
     "id": "qwen4-max",
     "name": "Qwen4 Max",
     "provider": "Alibaba",
