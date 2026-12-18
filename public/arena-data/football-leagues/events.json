@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-18T18:21:51.714Z",
+  "updatedAt": "2026-12-18T22:25:04.113Z",
   "events": [
     {
       "id": "fd-554940",
@@ -15826,9 +15826,13 @@
       "id": "fd-558482",
       "title": "Frosinone – Lazio",
       "utcDate": "2026-12-18T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 6,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LAZ",
