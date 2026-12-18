@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-18T13:19:07.292Z",
+  "updatedAt": "2026-12-18T18:21:51.714Z",
   "events": [
     {
       "id": "fd-554940",
@@ -16243,6 +16243,34 @@
       }
     },
     {
+      "id": "fd-558481",
+      "title": "Roma – Juventus",
+      "utcDate": "2026-12-19T19:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "JUV",
+          "name": "Juventus"
+        },
+        "home": {
+          "tla": "ROM",
+          "name": "Roma"
+        },
+        "context": [
+          "Competition: Serie A",
+          "Matchday: 16",
+          "Home team: Roma",
+          "Away team: Juventus"
+        ],
+        "matchday": 16,
+        "competition": "Serie A",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 558481. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "SA"
+      }
+    },
+    {
       "id": "fd-564793",
       "title": "Barça – Real Sociedad",
       "utcDate": "2026-12-19T20:00:00.000Z",
@@ -16268,6 +16296,34 @@
         "competition": "La Liga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564793. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PD"
+      }
+    },
+    {
+      "id": "fd-558484",
+      "title": "Fiorentina – Bologna",
+      "utcDate": "2026-12-20T11:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BOL",
+          "name": "Bologna"
+        },
+        "home": {
+          "tla": "FIO",
+          "name": "Fiorentina"
+        },
+        "context": [
+          "Competition: Serie A",
+          "Matchday: 16",
+          "Home team: Fiorentina",
+          "Away team: Bologna"
+        ],
+        "matchday": 16,
+        "competition": "Serie A",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 558484. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "SA"
       }
     },
     {
