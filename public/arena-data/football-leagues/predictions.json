@@ -55387,6 +55387,14 @@
           "kind": "scoreline"
         },
         "createdAt": "2026-12-18T01:29:04.591Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "away": 1,
+          "home": 2,
+          "kind": "scoreline"
+        },
+        "createdAt": "2026-12-18T06:17:11.005Z"
       }
     }
   }
