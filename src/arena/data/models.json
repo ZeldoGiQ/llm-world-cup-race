@@ -211,6 +211,15 @@
     "access": "early-access"
   },
   {
+    "id": "gpt-live-1.2",
+    "name": "GPT Live 1.2",
+    "provider": "OpenAI",
+    "color": "#10a37f",
+    "version": "gpt-live-1.2",
+    "releaseDate": "2026-12-15",
+    "access": "early-access"
+  },
+  {
     "id": "grok",
     "name": "Grok 4.3",
     "provider": "xAI",
