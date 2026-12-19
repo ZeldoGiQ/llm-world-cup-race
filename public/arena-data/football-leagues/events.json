@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-19T13:33:13.442Z",
+  "updatedAt": "2026-12-19T17:52:55.209Z",
   "events": [
     {
       "id": "fd-554940",
@@ -16671,6 +16671,34 @@
       }
     },
     {
+      "id": "fd-567386",
+      "title": "Amadora – Marítimo",
+      "utcDate": "2026-12-20T18:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "CSM",
+          "name": "Marítimo"
+        },
+        "home": {
+          "tla": "AMA",
+          "name": "Amadora"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 15",
+          "Home team: Amadora",
+          "Away team: Marítimo"
+        ],
+        "matchday": 15,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567386. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
       "id": "fd-565893",
       "title": "Schalke – M'gladbach",
       "utcDate": "2026-12-20T18:30:00.000Z",
@@ -16699,6 +16727,62 @@
       }
     },
     {
+      "id": "fd-558795",
+      "title": "PSV – Zwolle",
+      "utcDate": "2026-12-20T19:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ZWO",
+          "name": "Zwolle"
+        },
+        "home": {
+          "tla": "PSV",
+          "name": "PSV"
+        },
+        "context": [
+          "Competition: Eredivisie",
+          "Matchday: 17",
+          "Home team: PSV",
+          "Away team: Zwolle"
+        ],
+        "matchday": 17,
+        "competition": "Eredivisie",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 558795. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "DED"
+      }
+    },
+    {
+      "id": "fd-558483",
+      "title": "Atalanta – Napoli",
+      "utcDate": "2026-12-20T19:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "NAP",
+          "name": "Napoli"
+        },
+        "home": {
+          "tla": "ATA",
+          "name": "Atalanta"
+        },
+        "context": [
+          "Competition: Serie A",
+          "Matchday: 16",
+          "Home team: Atalanta",
+          "Away team: Napoli"
+        ],
+        "matchday": 16,
+        "competition": "Serie A",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 558483. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "SA"
+      }
+    },
+    {
       "id": "fd-564796",
       "title": "Deportivo – Real Madrid",
       "utcDate": "2026-12-20T20:00:00.000Z",
@@ -16724,6 +16808,34 @@
         "competition": "La Liga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564796. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PD"
+      }
+    },
+    {
+      "id": "fd-567389",
+      "title": "Santa Clara – Vitória SC",
+      "utcDate": "2026-12-20T20:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "GUI",
+          "name": "Vitória SC"
+        },
+        "home": {
+          "tla": "CD ",
+          "name": "Santa Clara"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 15",
+          "Home team: Santa Clara",
+          "Away team: Vitória SC"
+        ],
+        "matchday": 15,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567389. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
       }
     },
     {
