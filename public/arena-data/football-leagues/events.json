@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-19T17:52:55.209Z",
+  "updatedAt": "2026-12-19T21:39:38.776Z",
   "events": [
     {
       "id": "fd-554940",
@@ -15890,9 +15890,13 @@
       "id": "fd-560695",
       "title": "Brentford – Newcastle",
       "utcDate": "2026-12-19T12:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 4,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NEW",
@@ -15918,9 +15922,13 @@
       "id": "fd-564797",
       "title": "Sevilla FC – Santander",
       "utcDate": "2026-12-19T13:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 4,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SAN",
@@ -15946,9 +15954,13 @@
       "id": "fd-565895",
       "title": "Elversberg – HSV",
       "utcDate": "2026-12-19T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "HSV",
@@ -15974,9 +15986,13 @@
       "id": "fd-565896",
       "title": "Leverkusen – Frankfurt",
       "utcDate": "2026-12-19T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 4,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SGE",
@@ -16002,9 +16018,13 @@
       "id": "fd-565899",
       "title": "Mainz – 1. FC Köln",
       "utcDate": "2026-12-19T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "KOE",
@@ -16030,9 +16050,13 @@
       "id": "fd-565901",
       "title": "Augsburg – SC Paderborn",
       "utcDate": "2026-12-19T14:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SCP",
@@ -16058,9 +16082,13 @@
       "id": "fd-560692",
       "title": "Leeds United – Fulham",
       "utcDate": "2026-12-19T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FUL",
@@ -16086,9 +16114,13 @@
       "id": "fd-560696",
       "title": "Man City – Hull City",
       "utcDate": "2026-12-19T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "HUL",
@@ -16114,9 +16146,13 @@
       "id": "fd-560698",
       "title": "Bournemouth – Coventry City",
       "utcDate": "2026-12-19T15:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "COV",
@@ -16142,9 +16178,13 @@
       "id": "fd-564791",
       "title": "Valencia – Espanyol",
       "utcDate": "2026-12-19T15:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ESP",
