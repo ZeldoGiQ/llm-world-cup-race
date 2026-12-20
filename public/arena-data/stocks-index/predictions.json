@@ -5478,6 +5478,13 @@
         },
         "createdAt": "2026-12-20T08:04:22.105Z"
       },
+      "glm-5.3-prime": {
+        "value": {
+          "kind": "numeric",
+          "value": 26430
+        },
+        "createdAt": "2026-12-20T13:22:33.330Z"
+      },
       "glm-5.4": {
         "value": {
           "kind": "numeric",
@@ -5491,6 +5498,90 @@
           "value": 26430
         },
         "createdAt": "2026-12-20T08:04:28.481Z"
+      },
+      "gpt-6.2-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 26478.62
+        },
+        "createdAt": "2026-12-20T13:21:53.218Z"
+      },
+      "gpt-6.2-sol": {
+        "value": {
+          "kind": "numeric",
+          "value": 26457.57
+        },
+        "createdAt": "2026-12-20T13:22:36.405Z"
+      },
+      "gpt-6.3-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 26483.88
+        },
+        "createdAt": "2026-12-20T13:22:37.110Z"
+      },
+      "gpt-6.3-astra-healthcare": {
+        "value": {
+          "kind": "numeric",
+          "value": 26524.65
+        },
+        "createdAt": "2026-12-20T13:22:36.680Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 26420
+        },
+        "createdAt": "2026-12-20T13:25:28.584Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 26312.85
+        },
+        "createdAt": "2026-12-20T13:27:59.730Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 26405
+        },
+        "createdAt": "2026-12-20T13:27:17.564Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 26312.85
+        },
+        "createdAt": "2026-12-20T13:27:13.235Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 26390
+        },
+        "createdAt": "2026-12-20T13:28:44.765Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 26312.85
+        },
+        "createdAt": "2026-12-20T13:28:13.963Z"
+      },
+      "qwen4-35b-a3b": {
+        "value": {
+          "kind": "numeric",
+          "value": 26450
+        },
+        "createdAt": "2026-12-20T13:28:13.447Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 26460
+        },
+        "createdAt": "2026-12-20T13:29:04.629Z"
       }
     },
     "yf-gdaxi-2027-01-01": {
