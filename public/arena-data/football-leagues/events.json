@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-20T20:16:27.145Z",
+  "updatedAt": "2026-12-20T23:49:16.295Z",
   "events": [
     {
       "id": "fd-554940",
@@ -16658,9 +16658,13 @@
       "id": "fd-560699",
       "title": "Arsenal – Man United",
       "utcDate": "2026-12-20T16:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MUN",
@@ -16686,9 +16690,13 @@
       "id": "fd-565900",
       "title": "Union Berlin – Hoffenheim",
       "utcDate": "2026-12-20T16:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 5,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "TSG",
@@ -16714,9 +16722,13 @@
       "id": "fd-564789",
       "title": "Getafe – Levante",
       "utcDate": "2026-12-20T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LEV",
@@ -16742,9 +16754,13 @@
       "id": "fd-564790",
       "title": "Alavés – Elche",
       "utcDate": "2026-12-20T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ELC",
@@ -16770,9 +16786,13 @@
       "id": "fd-567386",
       "title": "Amadora – Marítimo",
       "utcDate": "2026-12-20T18:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CSM",
@@ -16798,9 +16818,13 @@
       "id": "fd-565893",
       "title": "Schalke – M'gladbach",
       "utcDate": "2026-12-20T18:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BMG",
@@ -16826,9 +16850,13 @@
       "id": "fd-558795",
       "title": "PSV – Zwolle",
       "utcDate": "2026-12-20T19:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ZWO",
@@ -16854,9 +16882,13 @@
       "id": "fd-558483",
       "title": "Atalanta – Napoli",
       "utcDate": "2026-12-20T19:45:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NAP",
@@ -16882,9 +16914,13 @@
       "id": "fd-564796",
       "title": "Deportivo – Real Madrid",
       "utcDate": "2026-12-20T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "RMA",
@@ -16910,9 +16946,13 @@
       "id": "fd-567389",
       "title": "Santa Clara – Vitória SC",
       "utcDate": "2026-12-20T20:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "GUI",
@@ -17128,6 +17168,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560702. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-562025",
+      "title": "Bolton – Burnley",
+      "utcDate": "2026-12-26T12:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BUR",
+          "name": "Burnley"
+        },
+        "home": {
+          "tla": "BOL",
+          "name": "Bolton"
+        },
+        "context": [
+          "Competition: Championship",
+          "Matchday: 23",
+          "Home team: Bolton",
+          "Away team: Burnley"
+        ],
+        "matchday": 23,
+        "competition": "Championship",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 562025. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "ELC"
       }
     },
     {
@@ -17495,6 +17563,34 @@
       }
     },
     {
+      "id": "fd-567393",
+      "title": "Casa Pia – Famalicão",
+      "utcDate": "2026-12-29T18:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "FAM",
+          "name": "Famalicão"
+        },
+        "home": {
+          "tla": "CAS",
+          "name": "Casa Pia"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: Casa Pia",
+          "Away team: Famalicão"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567393. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
       "id": "fd-560716",
       "title": "Hull City – Leeds United",
       "utcDate": "2026-12-29T19:30:00.000Z",
@@ -17576,6 +17672,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560720. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-567397",
+      "title": "SL Benfica – Sporting CP",
+      "utcDate": "2026-12-29T20:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SPO",
+          "name": "Sporting CP"
+        },
+        "home": {
+          "tla": "BEN",
+          "name": "SL Benfica"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: SL Benfica",
+          "Away team: Sporting CP"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567397. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
       }
     },
     {
@@ -17772,6 +17896,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560718. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-567400",
+      "title": "Estoril Praia – Alverca",
+      "utcDate": "2026-12-30T20:15:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ALV",
+          "name": "Alverca"
+        },
+        "home": {
+          "tla": "EST",
+          "name": "Estoril Praia"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: Estoril Praia",
+          "Away team: Alverca"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567400. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
       }
     }
   ]
