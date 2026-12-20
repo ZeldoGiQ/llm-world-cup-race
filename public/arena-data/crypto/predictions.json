@@ -23474,6 +23474,24 @@
         },
         "createdAt": "2026-12-19T10:01:00.259Z"
       }
+    },
+    "cg-btc-2026-12-22": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 46448
+        },
+        "createdAt": "2026-12-20T10:08:10.055Z"
+      }
+    },
+    "cg-eth-2026-12-22": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 1549.38
+        },
+        "createdAt": "2026-12-20T10:08:10.055Z"
+      }
     }
   }
 }
