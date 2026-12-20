@@ -1002,6 +1002,96 @@
         "code": "api-error",
         "createdAt": "2026-12-20T12:25:09.698Z"
       }
+    },
+    "fd-560699": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:33:51.253Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:29:30.411Z"
+      }
+    },
+    "fd-565900": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:38:12.281Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:33:52.366Z"
+      }
+    },
+    "fd-564789": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:42:34.095Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:38:13.340Z"
+      }
+    },
+    "fd-564790": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:46:55.612Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:42:35.010Z"
+      }
+    },
+    "fd-567386": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:51:17.411Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:46:56.600Z"
+      }
+    },
+    "fd-565893": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:55:39.395Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:51:18.665Z"
+      }
+    },
+    "fd-558795": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T13:00:00.995Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T12:55:40.436Z"
+      }
+    },
+    "fd-558483": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T17:14:55.811Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T17:10:35.107Z"
+      }
+    },
+    "fd-564796": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T17:19:18.077Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T17:14:56.749Z"
+      }
     }
   }
 }
