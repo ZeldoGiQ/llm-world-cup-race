@@ -5027,6 +5027,167 @@
           "value": 7066.17
         },
         "createdAt": "2026-12-13T04:22:28.992Z"
+      },
+      "claude-5.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 7085
+        },
+        "createdAt": "2026-12-20T02:16:45.562Z"
+      },
+      "claude-fable-5-2": {
+        "value": {
+          "kind": "numeric",
+          "value": 7095
+        },
+        "createdAt": "2026-12-20T02:16:43.442Z"
+      },
+      "claude-opus-5-5": {
+        "value": {
+          "kind": "numeric",
+          "value": 7085
+        },
+        "createdAt": "2026-12-20T02:16:44.026Z"
+      },
+      "deepseek": {
+        "value": {
+          "kind": "numeric",
+          "value": 7066.17
+        },
+        "createdAt": "2026-12-20T02:19:18.337Z"
+      },
+      "gemini-4-hydrogen": {
+        "value": {
+          "kind": "numeric",
+          "value": 7084.25
+        },
+        "createdAt": "2026-12-20T02:16:54.647Z"
+      },
+      "gemini-4-neon": {
+        "value": {
+          "kind": "numeric",
+          "value": 7094.43
+        },
+        "createdAt": "2026-12-20T02:17:21.732Z"
+      },
+      "gemini-flash": {
+        "value": {
+          "kind": "numeric",
+          "value": 7090
+        },
+        "createdAt": "2026-12-20T02:19:26.902Z"
+      },
+      "gemma-4-26b-a4b-it": {
+        "value": {
+          "kind": "numeric",
+          "value": 7125
+        },
+        "createdAt": "2026-12-20T02:19:23.532Z"
+      },
+      "gemma-4-31b-it": {
+        "value": {
+          "kind": "numeric",
+          "value": 7066.17
+        },
+        "createdAt": "2026-12-20T02:19:23.202Z"
+      },
+      "glm": {
+        "value": {
+          "kind": "numeric",
+          "value": 7085
+        },
+        "createdAt": "2026-12-20T02:19:43.982Z"
+      },
+      "glm-5.3-flashx": {
+        "value": {
+          "kind": "numeric",
+          "value": 7098
+        },
+        "createdAt": "2026-12-20T02:19:41.280Z"
+      },
+      "glm-5.3-prime": {
+        "value": {
+          "kind": "numeric",
+          "value": 7094.4
+        },
+        "createdAt": "2026-12-20T02:20:21.336Z"
+      },
+      "glm-5.4": {
+        "value": {
+          "kind": "numeric",
+          "value": 7090
+        },
+        "createdAt": "2026-12-20T02:20:00.677Z"
+      },
+      "gpt-6.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 7100
+        },
+        "createdAt": "2026-12-20T02:19:51.989Z"
+      },
+      "gpt-6.2-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 7112.1
+        },
+        "createdAt": "2026-12-20T02:20:24.781Z"
+      },
+      "gpt-6.2-sol": {
+        "value": {
+          "kind": "numeric",
+          "value": 7101.5
+        },
+        "createdAt": "2026-12-20T02:20:23.717Z"
+      },
+      "gpt-6.3-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 7118.46
+        },
+        "createdAt": "2026-12-20T02:20:24.699Z"
+      },
+      "gpt-6.3-astra-healthcare": {
+        "value": {
+          "kind": "numeric",
+          "value": 7118.45
+        },
+        "createdAt": "2026-12-20T02:20:28.958Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 7083.86
+        },
+        "createdAt": "2026-12-20T02:33:18.794Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 7066.17
+        },
+        "createdAt": "2026-12-20T02:25:23.791Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 7090
+        },
+        "createdAt": "2026-12-20T02:24:56.668Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 7066.17
+        },
+        "createdAt": "2026-12-20T02:33:39.464Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 7088
+        },
+        "createdAt": "2026-12-20T02:34:08.846Z"
       }
     },
     "yf-ndx-2026-12-25": {
