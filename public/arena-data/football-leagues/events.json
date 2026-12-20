@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-19T21:39:38.776Z",
+  "updatedAt": "2026-12-20T00:00:16.704Z",
   "events": [
     {
       "id": "fd-554940",
@@ -16210,9 +16210,13 @@
       "id": "fd-560700",
       "title": "Liverpool – Tottenham",
       "utcDate": "2026-12-19T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "TOT",
@@ -16238,9 +16242,13 @@
       "id": "fd-564792",
       "title": "Osasuna – Villarreal",
       "utcDate": "2026-12-19T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "VIL",
@@ -16266,9 +16274,13 @@
       "id": "fd-565898",
       "title": "RB Leipzig – Dortmund",
       "utcDate": "2026-12-19T17:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BVB",
@@ -16294,9 +16306,13 @@
       "id": "fd-558481",
       "title": "Roma – Juventus",
       "utcDate": "2026-12-19T19:45:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "JUV",
@@ -16322,9 +16338,13 @@
       "id": "fd-564793",
       "title": "Barça – Real Sociedad",
       "utcDate": "2026-12-19T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "RSO",
@@ -16879,6 +16899,34 @@
       }
     },
     {
+      "id": "fd-567383",
+      "title": "Rio Ave – SL Benfica",
+      "utcDate": "2026-12-21T18:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BEN",
+          "name": "SL Benfica"
+        },
+        "home": {
+          "tla": "RIO",
+          "name": "Rio Ave"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 15",
+          "Home team: Rio Ave",
+          "Away team: SL Benfica"
+        ],
+        "matchday": 15,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567383. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
       "id": "fd-560701",
       "title": "Chelsea – Aston Villa",
       "utcDate": "2026-12-21T20:00:00.000Z",
@@ -16932,6 +16980,90 @@
         "competition": "La Liga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564788. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PD"
+      }
+    },
+    {
+      "id": "fd-567387",
+      "title": "Famalicão – Porto",
+      "utcDate": "2026-12-21T20:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "FCP",
+          "name": "Porto"
+        },
+        "home": {
+          "tla": "FAM",
+          "name": "Famalicão"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 15",
+          "Home team: Famalicão",
+          "Away team: Porto"
+        ],
+        "matchday": 15,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567387. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
+      "id": "fd-567384",
+      "title": "Braga – Acad. Viseu",
+      "utcDate": "2026-12-22T18:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ACV",
+          "name": "Acad. Viseu"
+        },
+        "home": {
+          "tla": "SCB",
+          "name": "Braga"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 15",
+          "Home team: Braga",
+          "Away team: Acad. Viseu"
+        ],
+        "matchday": 15,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567384. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
+      "id": "fd-567385",
+      "title": "Sporting CP – Estoril Praia",
+      "utcDate": "2026-12-22T20:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "EST",
+          "name": "Estoril Praia"
+        },
+        "home": {
+          "tla": "SPO",
+          "name": "Sporting CP"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 15",
+          "Home team: Sporting CP",
+          "Away team: Estoril Praia"
+        ],
+        "matchday": 15,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567385. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
       }
     },
     {
@@ -17159,6 +17291,34 @@
       }
     },
     {
+      "id": "fd-567395",
+      "title": "Santa Clara – Amadora",
+      "utcDate": "2026-12-27T15:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "AMA",
+          "name": "Amadora"
+        },
+        "home": {
+          "tla": "CD ",
+          "name": "Santa Clara"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: Santa Clara",
+          "Away team: Amadora"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567395. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
       "id": "fd-560703",
       "title": "Man United – Nottingham",
       "utcDate": "2026-12-27T16:30:00.000Z",
@@ -17212,6 +17372,90 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560704. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-567399",
+      "title": "Marítimo – Braga",
+      "utcDate": "2026-12-28T18:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SCB",
+          "name": "Braga"
+        },
+        "home": {
+          "tla": "CSM",
+          "name": "Marítimo"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: Marítimo",
+          "Away team: Braga"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567399. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
+      "id": "fd-567398",
+      "title": "Gil Vicente – Arouca",
+      "utcDate": "2026-12-28T18:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "FCA",
+          "name": "Arouca"
+        },
+        "home": {
+          "tla": "GIL",
+          "name": "Gil Vicente"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: Gil Vicente",
+          "Away team: Arouca"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567398. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
+      }
+    },
+    {
+      "id": "fd-567394",
+      "title": "Porto – CD Nacional",
+      "utcDate": "2026-12-28T20:45:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "CDN",
+          "name": "CD Nacional"
+        },
+        "home": {
+          "tla": "FCP",
+          "name": "Porto"
+        },
+        "context": [
+          "Competition: Primeira Liga",
+          "Matchday: 16",
+          "Home team: Porto",
+          "Away team: CD Nacional"
+        ],
+        "matchday": 16,
+        "competition": "Primeira Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567394. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PPL"
       }
     },
     {
