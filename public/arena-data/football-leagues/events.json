@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-20T23:49:16.295Z",
+  "updatedAt": "2026-12-21T16:08:35.771Z",
   "events": [
     {
       "id": "fd-554940",
@@ -17924,6 +17924,34 @@
         "competition": "Primeira Liga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 567400. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PPL"
+      }
+    },
+    {
+      "id": "fd-560724",
+      "title": "Leeds United – Everton",
+      "utcDate": "2027-01-01T20:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "EVE",
+          "name": "Everton"
+        },
+        "home": {
+          "tla": "LEE",
+          "name": "Leeds United"
+        },
+        "context": [
+          "Competition: Premier League",
+          "Matchday: 19",
+          "Home team: Leeds United",
+          "Away team: Everton"
+        ],
+        "matchday": 19,
+        "competition": "Premier League",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560724. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PL"
       }
     }
   ]
