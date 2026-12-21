@@ -24228,6 +24228,188 @@
           "value": 45104
         },
         "createdAt": "2026-12-21T11:47:23.923Z"
+      },
+      "claude-5.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:18.698Z"
+      },
+      "claude-fable-5-2": {
+        "value": {
+          "kind": "numeric",
+          "value": 45100
+        },
+        "createdAt": "2026-12-21T18:20:17.775Z"
+      },
+      "claude-opus-5-5": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:17.393Z"
+      },
+      "deepseek": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:44.118Z"
+      },
+      "gemini-4-hydrogen": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:26.591Z"
+      },
+      "gemini-4-neon": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:40.540Z"
+      },
+      "gemini-flash": {
+        "value": {
+          "kind": "numeric",
+          "value": 73500
+        },
+        "createdAt": "2026-12-21T18:20:56.308Z"
+      },
+      "gemma-4-26b-a4b-it": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:49.468Z"
+      },
+      "gemma-4-31b-it": {
+        "value": {
+          "kind": "numeric",
+          "value": 52000
+        },
+        "createdAt": "2026-12-21T18:20:47.695Z"
+      },
+      "glm": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:20:58.746Z"
+      },
+      "glm-5.3-flashx": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:05.611Z"
+      },
+      "glm-5.3-prime": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:20.606Z"
+      },
+      "glm-5.4": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:09.427Z"
+      },
+      "gpt-6.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:10.405Z"
+      },
+      "gpt-6.2-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:23.013Z"
+      },
+      "gpt-6.2-sol": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:22.908Z"
+      },
+      "gpt-6.3-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:26.256Z"
+      },
+      "gpt-6.3-astra-healthcare": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:21:29.889Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:26:29.651Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:25:58.579Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:25:53.663Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:26:43.337Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:26:42.461Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 45104
+        },
+        "createdAt": "2026-12-21T18:26:46.814Z"
+      },
+      "qwen4-35b-a3b": {
+        "value": {
+          "kind": "numeric",
+          "value": 45100
+        },
+        "createdAt": "2026-12-21T18:26:53.320Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 45000
+        },
+        "createdAt": "2026-12-21T18:27:03.440Z"
       }
     },
     "cg-eth-2026-12-23": {
@@ -24237,6 +24419,189 @@
           "value": 1493.6
         },
         "createdAt": "2026-12-21T11:47:23.923Z"
+      },
+      "claude-5.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:27:07.532Z"
+      },
+      "claude-fable-5-2": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:27:06.591Z"
+      },
+      "claude-opus-5-5": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:27:06.152Z"
+      },
+      "deepseek": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:19.340Z"
+      },
+      "gemini-4-hydrogen": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:27:19.478Z"
+      },
+      "gemini-4-neon": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:27:10.725Z"
+      },
+      "gemini-flash": {
+        "value": {
+          "kind": "numeric",
+          "value": 3400
+        },
+        "createdAt": "2026-12-21T18:28:28.203Z"
+      },
+      "gemma-4-26b-a4b-it": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:24.226Z"
+      },
+      "gemma-4-31b-it": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:22.142Z"
+      },
+      "glm": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:31.040Z"
+      },
+      "glm-5.3-flashx": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:39.590Z"
+      },
+      "glm-5.3-prime": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:29:03.398Z"
+      },
+      "glm-5.4": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:46.306Z"
+      },
+      "gpt-6.1": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:28:43.346Z"
+      },
+      "gpt-6.2-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:29:05.956Z"
+      },
+      "gpt-6.2-sol": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:29:05.565Z"
+      },
+      "gpt-6.3-astra": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:29:07.046Z"
+      },
+      "gpt-6.3-astra-healthcare": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:29:10.861Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:34:22.865Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:33:43.287Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 1492
+        },
+        "createdAt": "2026-12-21T18:33:38.853Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:34:33.333Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:34:29.719Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6
+        },
+        "createdAt": "2026-12-21T18:34:28.147Z"
+      },
+      "qwen4-35b-a3b": {
+        "value": {
+          "kind": "numeric",
+          "value": 1493.6,
+          "rationale": "Only ~29.5 hours from the last known price to resolution, so this is a nowcast. ETH's ~1.2-day volatility is a few percent and the distribution is near-symmetric around the current level, so the median (optimal under absolute error) is the latest observed CoinGecko price."
+        },
+        "createdAt": "2026-12-21T18:34:37.910Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 1490
+        },
+        "createdAt": "2026-12-21T18:34:43.551Z"
       }
     }
   }
