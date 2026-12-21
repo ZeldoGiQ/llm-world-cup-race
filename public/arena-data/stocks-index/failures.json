@@ -90,6 +90,36 @@
         "code": "api-error",
         "createdAt": "2026-12-13T14:43:30.247Z"
       }
+    },
+    "yf-gdaxi-2026-12-25": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T21:35:54.263Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T21:31:34.194Z"
+      }
+    },
+    "yf-gspc-2026-12-25": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T21:31:32.515Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T21:27:11.652Z"
+      }
+    },
+    "yf-ndx-2026-12-25": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T21:40:16.602Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-20T21:35:55.657Z"
+      }
     }
   }
 }
