@@ -35,6 +35,15 @@
     "access": "early-access"
   },
   {
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "color": "#d97757",
+    "version": "claude-opus-5-6",
+    "releaseDate": "2026-12-21",
+    "access": "early-access"
+  },
+  {
     "id": "deepseek",
     "name": "DeepSeek V4 Pro",
     "provider": "DeepSeek",
