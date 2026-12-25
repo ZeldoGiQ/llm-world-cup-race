@@ -87,6 +87,15 @@
     "access": "public"
   },
   {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "color": "#4285f4",
+    "version": "google/gemini-helium",
+    "releaseDate": "2026-12-24",
+    "access": "early-access"
+  },
+  {
     "id": "gemma-4-26b-a4b-it",
     "name": "Gemma 4 26b A4b It",
     "provider": "Google",
