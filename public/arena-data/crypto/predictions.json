@@ -25475,6 +25475,13 @@
         },
         "createdAt": "2026-12-24T02:41:16.778Z"
       },
+      "gemini-helium": {
+        "value": {
+          "kind": "numeric",
+          "value": 47000
+        },
+        "createdAt": "2026-12-25T10:13:42.064Z"
+      },
       "gemma-4-26b-a4b-it": {
         "value": {
           "kind": "numeric",
@@ -25672,6 +25679,13 @@
           "value": 3450
         },
         "createdAt": "2026-12-24T02:51:43.767Z"
+      },
+      "gemini-helium": {
+        "value": {
+          "kind": "numeric",
+          "value": 1526.53
+        },
+        "createdAt": "2026-12-25T10:18:11.569Z"
       },
       "gemma-4-26b-a4b-it": {
         "value": {
@@ -25872,6 +25886,13 @@
         },
         "createdAt": "2026-12-25T03:47:44.257Z"
       },
+      "gemini-helium": {
+        "value": {
+          "kind": "numeric",
+          "value": 49184
+        },
+        "createdAt": "2026-12-25T11:02:20.477Z"
+      },
       "gemma-4-26b-a4b-it": {
         "value": {
           "kind": "numeric",
@@ -26069,6 +26090,13 @@
           "value": 2650
         },
         "createdAt": "2026-12-25T03:54:46.289Z"
+      },
+      "gemini-helium": {
+        "value": {
+          "kind": "numeric",
+          "value": 1558.32
+        },
+        "createdAt": "2026-12-25T11:06:55.781Z"
       },
       "gemma-4-26b-a4b-it": {
         "value": {
