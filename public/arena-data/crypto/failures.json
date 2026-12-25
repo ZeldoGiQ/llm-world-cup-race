@@ -442,6 +442,26 @@
         "code": "api-error",
         "createdAt": "2026-12-23T21:57:42.731Z"
       }
+    },
+    "cg-btc-2026-12-25": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-24T17:17:15.617Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-24T17:12:51.296Z"
+      }
+    },
+    "cg-eth-2026-12-25": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-24T17:21:40.033Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-24T17:17:18.172Z"
+      }
     }
   }
 }
