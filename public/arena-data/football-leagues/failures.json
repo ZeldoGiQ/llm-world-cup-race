@@ -1162,6 +1162,76 @@
         "code": "api-error",
         "createdAt": "2026-12-22T15:54:48.486Z"
       }
+    },
+    "fd-560702": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:47:24.043Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:43:02.209Z"
+      }
+    },
+    "fd-562025": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:51:46.306Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:47:25.406Z"
+      }
+    },
+    "fd-562026": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:56:07.763Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:51:47.620Z"
+      }
+    },
+    "fd-560705": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:00:30.416Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T09:56:08.822Z"
+      }
+    },
+    "fd-560708": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:04:52.721Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:00:31.684Z"
+      }
+    },
+    "fd-560709": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:09:15.158Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:04:54.044Z"
+      }
+    },
+    "fd-560711": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:13:37.145Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-26T10:09:16.085Z"
+      }
     }
   }
 }

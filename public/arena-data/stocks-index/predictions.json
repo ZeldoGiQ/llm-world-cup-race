@@ -6141,6 +6141,63 @@
           "value": 28077.2
         },
         "createdAt": "2026-12-26T04:38:35.306Z"
+      },
+      "grok-4.7": {
+        "value": {
+          "kind": "numeric",
+          "value": 27970
+        },
+        "createdAt": "2026-12-26T11:02:57.258Z"
+      },
+      "kimi-k2.7-code": {
+        "value": {
+          "kind": "numeric",
+          "value": 27950
+        },
+        "createdAt": "2026-12-26T11:01:47.598Z"
+      },
+      "kimi-k3": {
+        "value": {
+          "kind": "numeric",
+          "value": 27950
+        },
+        "createdAt": "2026-12-26T11:01:51.574Z"
+      },
+      "qwen": {
+        "value": {
+          "kind": "numeric",
+          "value": 27826.76
+        },
+        "createdAt": "2026-12-26T11:03:25.851Z"
+      },
+      "qwen3.8-2.4t-a95b": {
+        "value": {
+          "kind": "numeric",
+          "value": 27900
+        },
+        "createdAt": "2026-12-26T11:04:12.774Z"
+      },
+      "qwen3.8-27b": {
+        "value": {
+          "kind": "numeric",
+          "value": 27890
+        },
+        "createdAt": "2026-12-26T11:04:06.218Z"
+      },
+      "qwen4-35b-a3b": {
+        "value": {
+          "kind": "numeric",
+          "value": 27900
+        },
+        "createdAt": "2026-12-26T11:04:20.071Z"
+      },
+      "qwen4-max": {
+        "value": {
+          "kind": "numeric",
+          "value": 27920,
+          "rationale": "Resolves Thu Dec 31 2026 (Jan 1 holiday). ~8 sessions from the 27826.76 anchor on Dec 18. Random walk with small positive log-drift (~+0.3%) plus mild year-end seasonality; 8-day sigma ~3.4% makes median near flat-to-slightly-up optimal for absolute error."
+        },
+        "createdAt": "2026-12-26T11:04:28.289Z"
       }
     }
   }
