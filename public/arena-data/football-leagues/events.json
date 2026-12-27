@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-27T13:56:25.028Z",
+  "updatedAt": "2026-12-27T19:07:08.599Z",
   "events": [
     {
       "id": "fd-554940",
@@ -17458,9 +17458,13 @@
       "id": "fd-560706",
       "title": "Coventry City – Chelsea",
       "utcDate": "2026-12-27T14:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CHE",
