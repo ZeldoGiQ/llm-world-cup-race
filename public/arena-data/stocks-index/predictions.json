@@ -6199,6 +6199,33 @@
         },
         "createdAt": "2026-12-26T11:04:28.289Z"
       }
+    },
+    "yf-gdaxi-2027-01-08": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 26305.62
+        },
+        "createdAt": "2026-12-27T11:08:44.615Z"
+      }
+    },
+    "yf-gspc-2027-01-08": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 7430.93
+        },
+        "createdAt": "2026-12-27T11:08:44.615Z"
+      }
+    },
+    "yf-ndx-2027-01-08": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 28003.51
+        },
+        "createdAt": "2026-12-27T11:08:44.615Z"
+      }
     }
   }
 }
