@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-26T23:59:36.696Z",
+  "updatedAt": "2026-12-27T06:30:01.922Z",
   "events": [
     {
       "id": "fd-554940",
@@ -17426,9 +17426,13 @@
       "id": "fd-560707",
       "title": "Newcastle – Man City",
       "utcDate": "2026-12-26T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MCI",
