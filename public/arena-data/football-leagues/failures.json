@@ -1292,6 +1292,36 @@
         "code": "api-error",
         "createdAt": "2026-12-27T14:28:48.098Z"
       }
+    },
+    "fd-567399": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-28T06:02:53.170Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-28T05:58:30.918Z"
+      }
+    },
+    "fd-567398": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-28T16:21:46.554Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-28T16:17:23.699Z"
+      }
+    },
+    "fd-567394": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-28T16:26:10.964Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-28T16:21:48.082Z"
+      }
     }
   }
 }
