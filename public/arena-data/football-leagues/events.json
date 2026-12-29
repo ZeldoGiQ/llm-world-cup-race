@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-27T23:14:08.496Z",
+  "updatedAt": "2026-12-29T04:55:36.349Z",
   "events": [
     {
       "id": "fd-554940",
@@ -17586,9 +17586,13 @@
       "id": "fd-567399",
       "title": "Marítimo – Braga",
       "utcDate": "2026-12-28T18:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SCB",
@@ -17614,9 +17618,13 @@
       "id": "fd-567398",
       "title": "Gil Vicente – Arouca",
       "utcDate": "2026-12-28T18:45:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FCA",
@@ -17642,9 +17650,13 @@
       "id": "fd-567394",
       "title": "Porto – CD Nacional",
       "utcDate": "2026-12-28T20:45:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CDN",
@@ -18644,6 +18656,90 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560734. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-565908",
+      "title": "Dortmund – Mainz",
+      "utcDate": "2027-01-08T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "M05",
+          "name": "Mainz"
+        },
+        "home": {
+          "tla": "BVB",
+          "name": "Dortmund"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: Dortmund",
+          "Away team: Mainz"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565908. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565902",
+      "title": "Stuttgart – Augsburg",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "FCA",
+          "name": "Augsburg"
+        },
+        "home": {
+          "tla": "VFB",
+          "name": "Stuttgart"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: Stuttgart",
+          "Away team: Augsburg"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565902. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565904",
+      "title": "1. FC Köln – Freiburg",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SCF",
+          "name": "Freiburg"
+        },
+        "home": {
+          "tla": "KOE",
+          "name": "1. FC Köln"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: 1. FC Köln",
+          "Away team: Freiburg"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565904. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
       }
     }
   ]
