@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-30T02:12:01.673Z",
+  "updatedAt": "2026-12-30T09:51:11.782Z",
   "events": [
     {
       "id": "fd-554940",
@@ -17682,9 +17682,13 @@
       "id": "fd-567393",
       "title": "Casa Pia – Famalicão",
       "utcDate": "2026-12-29T18:45:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "FAM",
@@ -17710,9 +17714,13 @@
       "id": "fd-560716",
       "title": "Hull City – Leeds United",
       "utcDate": "2026-12-29T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 5,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LEE",
@@ -17738,9 +17746,13 @@
       "id": "fd-560719",
       "title": "Tottenham – Brighton Hove",
       "utcDate": "2026-12-29T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BHA",
@@ -17766,9 +17778,13 @@
       "id": "fd-560720",
       "title": "Everton – Man City",
       "utcDate": "2026-12-29T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "MCI",
@@ -17794,9 +17810,13 @@
       "id": "fd-567397",
       "title": "SL Benfica – Sporting CP",
       "utcDate": "2026-12-29T20:45:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SPO",
