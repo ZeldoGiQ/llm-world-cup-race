@@ -1372,6 +1372,86 @@
         "code": "api-error",
         "createdAt": "2026-12-29T16:46:29.908Z"
       }
+    },
+    "fd-560712": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:49:15.565Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:44:54.012Z"
+      }
+    },
+    "fd-560713": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:53:38.819Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:49:16.752Z"
+      }
+    },
+    "fd-560715": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:58:01.850Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:53:40.225Z"
+      }
+    },
+    "fd-560717": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:02:24.567Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T11:58:03.265Z"
+      }
+    },
+    "fd-560721": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:06:47.352Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:02:25.880Z"
+      }
+    },
+    "fd-560714": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:11:09.527Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:06:48.785Z"
+      }
+    },
+    "fd-560718": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:15:31.270Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:11:10.705Z"
+      }
+    },
+    "fd-567400": {
+      "gpt-live-1.1": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:19:53.467Z"
+      },
+      "gpt-live-1.2": {
+        "code": "api-error",
+        "createdAt": "2026-12-30T12:15:32.482Z"
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-30T09:51:11.782Z",
+  "updatedAt": "2026-12-30T23:59:19.489Z",
   "events": [
     {
       "id": "fd-554940",
@@ -17842,9 +17842,13 @@
       "id": "fd-560712",
       "title": "Fulham – Arsenal",
       "utcDate": "2026-12-30T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ARS",
@@ -17870,9 +17874,13 @@
       "id": "fd-560713",
       "title": "Coventry City – Brentford",
       "utcDate": "2026-12-30T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 3,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BRE",
@@ -17898,9 +17906,13 @@
       "id": "fd-560715",
       "title": "Newcastle – Nottingham",
       "utcDate": "2026-12-30T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "NOT",
@@ -17926,9 +17938,13 @@
       "id": "fd-560717",
       "title": "Man United – Sunderland",
       "utcDate": "2026-12-30T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 0,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "SUN",
@@ -17954,9 +17970,13 @@
       "id": "fd-560721",
       "title": "Crystal Palace – Bournemouth",
       "utcDate": "2026-12-30T19:30:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 2,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "BOU",
