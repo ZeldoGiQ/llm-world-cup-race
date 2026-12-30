@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-29T04:55:36.349Z",
+  "updatedAt": "2026-12-30T02:12:01.673Z",
   "events": [
     {
       "id": "fd-554940",
@@ -18739,6 +18739,174 @@
         "matchday": 15,
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565904. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565905",
+      "title": "Frankfurt – Schalke",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "S04",
+          "name": "Schalke"
+        },
+        "home": {
+          "tla": "SGE",
+          "name": "Frankfurt"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: Frankfurt",
+          "Away team: Schalke"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565905. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565906",
+      "title": "Hoffenheim – Elversberg",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "ELV",
+          "name": "Elversberg"
+        },
+        "home": {
+          "tla": "TSG",
+          "name": "Hoffenheim"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: Hoffenheim",
+          "Away team: Elversberg"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565906. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565910",
+      "title": "SC Paderborn – RB Leipzig",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "RBL",
+          "name": "RB Leipzig"
+        },
+        "home": {
+          "tla": "SCP",
+          "name": "SC Paderborn"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: SC Paderborn",
+          "Away team: RB Leipzig"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565910. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565907",
+      "title": "M'gladbach – Bayern",
+      "utcDate": "2027-01-09T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "FCB",
+          "name": "Bayern"
+        },
+        "home": {
+          "tla": "BMG",
+          "name": "M'gladbach"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: M'gladbach",
+          "Away team: Bayern"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565907. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565909",
+      "title": "Bremen – Union Berlin",
+      "utcDate": "2027-01-10T14:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "UNB",
+          "name": "Union Berlin"
+        },
+        "home": {
+          "tla": "SVW",
+          "name": "Bremen"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: Bremen",
+          "Away team: Union Berlin"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565909. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565903",
+      "title": "HSV – Leverkusen",
+      "utcDate": "2027-01-10T16:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "B04",
+          "name": "Leverkusen"
+        },
+        "home": {
+          "tla": "HSV",
+          "name": "HSV"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 15",
+          "Home team: HSV",
+          "Away team: Leverkusen"
+        ],
+        "matchday": 15,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565903. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
       }
     }
