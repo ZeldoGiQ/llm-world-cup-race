@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-30T23:59:19.489Z",
+  "updatedAt": "2026-12-31T07:16:55.377Z",
   "events": [
     {
       "id": "fd-554940",
@@ -18002,9 +18002,13 @@
       "id": "fd-560714",
       "title": "Aston Villa – Liverpool",
       "utcDate": "2026-12-30T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 5,
+        "home": 2,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "LIV",
@@ -18030,9 +18034,13 @@
       "id": "fd-560718",
       "title": "Ipswich Town – Chelsea",
       "utcDate": "2026-12-30T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 4,
+        "home": 0,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "CHE",
@@ -18058,9 +18066,13 @@
       "id": "fd-567400",
       "title": "Estoril Praia – Alverca",
       "utcDate": "2026-12-30T20:15:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 1,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "ALV",
