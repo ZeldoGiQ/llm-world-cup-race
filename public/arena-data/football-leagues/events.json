@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2026-12-31T07:16:55.377Z",
+  "updatedAt": "2027-01-01T03:11:58.587Z",
   "events": [
     {
       "id": "fd-554940",
@@ -18959,6 +18959,62 @@
         "matchday": 15,
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565903. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565914",
+      "title": "RB Leipzig – Stuttgart",
+      "utcDate": "2027-01-12T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "VFB",
+          "name": "Stuttgart"
+        },
+        "home": {
+          "tla": "RBL",
+          "name": "RB Leipzig"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: RB Leipzig",
+          "Away team: Stuttgart"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565914. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565911",
+      "title": "Mainz – Hoffenheim",
+      "utcDate": "2027-01-12T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "TSG",
+          "name": "Hoffenheim"
+        },
+        "home": {
+          "tla": "M05",
+          "name": "Mainz"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: Mainz",
+          "Away team: Hoffenheim"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565911. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
       }
     }
