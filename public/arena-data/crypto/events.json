@@ -1,6 +1,6 @@
 {
   "category": "crypto",
-  "updatedAt": "2027-01-01T03:11:58.587Z",
+  "updatedAt": "2027-01-01T11:47:56.260Z",
   "events": [
     {
       "id": "cg-btc-2026-07-29",
@@ -6787,9 +6787,12 @@
         "es": "Cierre de BTC el 2027-01-01"
       },
       "utcDate": "2027-01-01T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 49330.54
+      },
       "metadata": {
         "day": "2027-01-01",
         "coinId": "bitcoin",
@@ -6812,9 +6815,12 @@
         "es": "Cierre de ETH el 2027-01-01"
       },
       "utcDate": "2027-01-01T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 1597.77
+      },
       "metadata": {
         "day": "2027-01-01",
         "coinId": "ethereum",
