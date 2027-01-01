@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2027-01-01T03:11:58.587Z",
+  "updatedAt": "2027-01-01T20:27:20.472Z",
   "events": [
     {
       "id": "fd-554940",
@@ -19015,6 +19015,34 @@
         "matchday": 16,
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565911. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565917",
+      "title": "Augsburg – M'gladbach",
+      "utcDate": "2027-01-12T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BMG",
+          "name": "M'gladbach"
+        },
+        "home": {
+          "tla": "FCA",
+          "name": "Augsburg"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: Augsburg",
+          "Away team: M'gladbach"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565917. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
       }
     }
