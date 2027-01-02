@@ -1,6 +1,6 @@
 {
   "category": "football-leagues",
-  "updatedAt": "2027-01-01T20:27:20.472Z",
+  "updatedAt": "2027-01-02T01:37:00.977Z",
   "events": [
     {
       "id": "fd-554940",
@@ -18098,9 +18098,13 @@
       "id": "fd-560724",
       "title": "Leeds United – Everton",
       "utcDate": "2027-01-01T20:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "scoreline",
-      "resolution": null,
+      "resolution": {
+        "away": 1,
+        "home": 3,
+        "kind": "scoreline"
+      },
       "metadata": {
         "away": {
           "tla": "EVE",
@@ -18372,6 +18376,34 @@
         "competition": "Premier League",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 560722. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "PL"
+      }
+    },
+    {
+      "id": "fd-564806",
+      "title": "Villarreal – Sevilla FC",
+      "utcDate": "2027-01-03T13:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SEV",
+          "name": "Sevilla FC"
+        },
+        "home": {
+          "tla": "VIL",
+          "name": "Villarreal"
+        },
+        "context": [
+          "Competition: La Liga",
+          "Matchday: 18",
+          "Home team: Villarreal",
+          "Away team: Sevilla FC"
+        ],
+        "matchday": 18,
+        "competition": "La Liga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 564806. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "PD"
       }
     },
     {
@@ -19043,6 +19075,146 @@
         "matchday": 16,
         "competition": "Bundesliga",
         "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565917. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565919",
+      "title": "1. FC Köln – Dortmund",
+      "utcDate": "2027-01-12T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "BVB",
+          "name": "Dortmund"
+        },
+        "home": {
+          "tla": "KOE",
+          "name": "1. FC Köln"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: 1. FC Köln",
+          "Away team: Dortmund"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565919. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565918",
+      "title": "Elversberg – Frankfurt",
+      "utcDate": "2027-01-13T17:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SGE",
+          "name": "Frankfurt"
+        },
+        "home": {
+          "tla": "ELV",
+          "name": "Elversberg"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: Elversberg",
+          "Away team: Frankfurt"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565918. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565912",
+      "title": "Freiburg – HSV",
+      "utcDate": "2027-01-13T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "HSV",
+          "name": "HSV"
+        },
+        "home": {
+          "tla": "SCF",
+          "name": "Freiburg"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: Freiburg",
+          "Away team: HSV"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565912. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565915",
+      "title": "Union Berlin – SC Paderborn",
+      "utcDate": "2027-01-13T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "SCP",
+          "name": "SC Paderborn"
+        },
+        "home": {
+          "tla": "UNB",
+          "name": "Union Berlin"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: Union Berlin",
+          "Away team: SC Paderborn"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565915. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
+        "competitionCode": "BL1"
+      }
+    },
+    {
+      "id": "fd-565916",
+      "title": "Bayern – Leverkusen",
+      "utcDate": "2027-01-13T19:30:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "scoreline",
+      "resolution": null,
+      "metadata": {
+        "away": {
+          "tla": "B04",
+          "name": "Leverkusen"
+        },
+        "home": {
+          "tla": "FCB",
+          "name": "Bayern"
+        },
+        "context": [
+          "Competition: Bundesliga",
+          "Matchday: 16",
+          "Home team: Bayern",
+          "Away team: Leverkusen"
+        ],
+        "matchday": 16,
+        "competition": "Bundesliga",
+        "resolutionRule": "Official full-time score after 90 minutes (plus stoppage time) as reported by football-data.org for match 565916. Extra time and penalty shootouts do not count. If the match is postponed, abandoned or cancelled, the event is voided.",
         "competitionCode": "BL1"
       }
     }

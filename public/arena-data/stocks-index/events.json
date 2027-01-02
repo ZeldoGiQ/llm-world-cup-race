@@ -1,6 +1,6 @@
 {
   "category": "stocks-index",
-  "updatedAt": "2026-12-27T13:56:25.028Z",
+  "updatedAt": "2027-01-02T01:37:00.977Z",
   "events": [
     {
       "id": "yf-gdaxi-2026-08-07",
@@ -1694,9 +1694,12 @@
         "es": "Cierre de DAX el 2027-01-01"
       },
       "utcDate": "2026-12-28T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 26585.06
+      },
       "metadata": {
         "period": "Week ending 2027-01-01",
         "symbol": "DAX",
@@ -1724,9 +1727,12 @@
         "es": "Cierre de S&P 500 el 2027-01-01"
       },
       "utcDate": "2026-12-28T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 7265.61
+      },
       "metadata": {
         "period": "Week ending 2027-01-01",
         "symbol": "S&P 500",
@@ -1754,9 +1760,12 @@
         "es": "Cierre de Nasdaq 100 el 2027-01-01"
       },
       "utcDate": "2026-12-28T00:00:00.000Z",
-      "status": "UPCOMING",
+      "status": "RESOLVED",
       "predictionType": "numeric",
-      "resolution": null,
+      "resolution": {
+        "kind": "numeric",
+        "value": 27264.36
+      },
       "metadata": {
         "period": "Week ending 2027-01-01",
         "symbol": "Nasdaq 100",

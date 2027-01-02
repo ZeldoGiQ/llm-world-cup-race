@@ -29101,6 +29101,24 @@
         },
         "createdAt": "2027-01-01T04:47:52.736Z"
       }
+    },
+    "cg-btc-2027-01-04": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 46942
+        },
+        "createdAt": "2027-01-02T01:12:38.510Z"
+      }
+    },
+    "cg-eth-2027-01-04": {
+      "baseline-randomwalk": {
+        "value": {
+          "kind": "numeric",
+          "value": 1540.87
+        },
+        "createdAt": "2027-01-02T01:12:38.510Z"
+      }
     }
   }
 }

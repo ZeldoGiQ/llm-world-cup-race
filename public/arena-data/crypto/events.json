@@ -1,6 +1,6 @@
 {
   "category": "crypto",
-  "updatedAt": "2027-01-01T11:47:56.260Z",
+  "updatedAt": "2027-01-02T01:37:00.977Z",
   "events": [
     {
       "id": "cg-btc-2026-07-29",
@@ -6932,6 +6932,56 @@
         ],
         "previousClose": 1589.7,
         "resolutionRule": "USD price of ETH as reported by the CoinGecko API for 2027-01-03 at 00:00 UTC (endpoint /coins/ethereum/history?date=DD-MM-YYYY, field market_data.current_price.usd). Rounded to two decimals. If CoinGecko does not report a price for that date, the event is voided."
+      }
+    },
+    {
+      "id": "cg-btc-2027-01-04",
+      "title": "BTC close on 2027-01-04",
+      "titles": {
+        "de": "BTC-Schlusskurs am 2027-01-04",
+        "en": "BTC close on 2027-01-04",
+        "es": "Cierre de BTC el 2027-01-04"
+      },
+      "utcDate": "2027-01-04T00:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "numeric",
+      "resolution": null,
+      "metadata": {
+        "day": "2027-01-04",
+        "coinId": "bitcoin",
+        "symbol": "BTC",
+        "context": [
+          "Asset: BTC (bitcoin) priced in USD",
+          "Latest price known at event creation: 46942.00 USD",
+          "Resolution uses the CoinGecko daily snapshot at 00:00 UTC."
+        ],
+        "previousClose": 46942,
+        "resolutionRule": "USD price of BTC as reported by the CoinGecko API for 2027-01-04 at 00:00 UTC (endpoint /coins/bitcoin/history?date=DD-MM-YYYY, field market_data.current_price.usd). Rounded to two decimals. If CoinGecko does not report a price for that date, the event is voided."
+      }
+    },
+    {
+      "id": "cg-eth-2027-01-04",
+      "title": "ETH close on 2027-01-04",
+      "titles": {
+        "de": "ETH-Schlusskurs am 2027-01-04",
+        "en": "ETH close on 2027-01-04",
+        "es": "Cierre de ETH el 2027-01-04"
+      },
+      "utcDate": "2027-01-04T00:00:00.000Z",
+      "status": "UPCOMING",
+      "predictionType": "numeric",
+      "resolution": null,
+      "metadata": {
+        "day": "2027-01-04",
+        "coinId": "ethereum",
+        "symbol": "ETH",
+        "context": [
+          "Asset: ETH (ethereum) priced in USD",
+          "Latest price known at event creation: 1540.87 USD",
+          "Resolution uses the CoinGecko daily snapshot at 00:00 UTC."
+        ],
+        "previousClose": 1540.87,
+        "resolutionRule": "USD price of ETH as reported by the CoinGecko API for 2027-01-04 at 00:00 UTC (endpoint /coins/ethereum/history?date=DD-MM-YYYY, field market_data.current_price.usd). Rounded to two decimals. If CoinGecko does not report a price for that date, the event is voided."
       }
     }
   ]
